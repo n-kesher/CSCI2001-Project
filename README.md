@@ -8,3 +8,8 @@ To run you first need to install pygame
 py -m pip install pygame
 ```
 Then run the main.py file
+
+## Course Ideas
+1. Functions
+2. Nested for loops
+3. Multidimensional Arrays
